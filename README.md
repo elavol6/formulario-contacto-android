@@ -1,2 +1,17 @@
-# formulario-contacto-android
-Proyecto de tarea para un curso de desarrollo Android. La aplicación consta de un formulario de contacto (Activity 1) y una pantalla de confirmación (Activity 2). Implementa Material Design, un picker de fecha y la funcionalidad de precargar datos para su edición.
+# Formulario de Contacto Android
+
+Este proyecto es una aplicación Android para gestionar formularios de contacto.
+
+## Características
+- Validación de campos
+- Envío de datos
+- Interfaz sencilla
+
+## Instalación
+1. Clona el repositorio.
+2. Abre el proyecto en Android Studio.
+
+## Uso
+Completa el formulario y envía tus datos.
+
+---
